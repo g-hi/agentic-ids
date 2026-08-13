@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Model artifacts — do not commit trained .pkl files to version control
+models/*.pkl
+
+# Audit logs
+logs/*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing & coverage
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Jupyter (if used for exploratory analysis)
+.ipynb_checkpoints/
+*.ipynb
+
+# Large datasets
+Data.csv
+Label.csv
+
+# Trained model artifacts
+models/
